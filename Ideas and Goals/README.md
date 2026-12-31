@@ -19,3 +19,4 @@
 - Practice Python testing and structured logging by adding both to an existing project.
 - Document core networking and identity concepts that apply across on-prem and cloud environments.
 - Make one project fully reproducible with setup instructions, sample data, and example output.
+- Clean up HacktheBox writeups.
