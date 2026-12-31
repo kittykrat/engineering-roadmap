@@ -1,6 +1,6 @@
 ### Ideas & Goals
 
-## Backburner / Planned
+#### Backburner / Planned
 
 - Continue working on scripts already in progress.
 - Prepare for the SC-200 certification.
@@ -10,7 +10,7 @@
 - Finish reading the *Security Engineering* book.
 - Document core networking and identity concepts across on-premises and cloud environments.
 
-## Feasible Weekend Projects
+#### Feasible Weekend Projects
 
 - Build a local Wazuh lab that monitors Windows events and alerts on repeated failed logons.
 - Add one Linux machine to Wazuh and monitor SSH logins or configuration changes.
