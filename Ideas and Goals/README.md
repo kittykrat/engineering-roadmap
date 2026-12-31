@@ -1,9 +1,21 @@
 ### Ideas & Goals
 
-- Wazuh implementation
+- Build a Wazuh lab to monitor Windows events and alert on repeated failed logons.
 - Work on scripts already in progress
 - SC-200
 - SC-500
 - AWS research
 - Google Cloud research
 - Finish reading Security Engineering book
+- Add a Linux machine to Wazuh and monitor SSH logins and configuration changes.
+- Create a small portfolio of Sigma-style detection rules with notes on log sources and false positives.
+- Write investigation playbooks for alerts you create.
+- Build a read-only Active Directory group membership and file-share permission review report.
+- Create a PowerShell checker for a handful of Windows security settings.
+- Improve your failed-logon triage tool with filters, time ranges, and summary statistics.
+- Extend your log-enrichment project using local sample data, structured logging, and tests.
+- Create a small Terraform example and scan it for insecure settings without deploying it.
+- Run a local container and document its exposed ports and security configuration.
+- Practice Python testing and structured logging by adding both to an existing project.
+- Document core networking and identity concepts that apply across on-prem and cloud environments.
+- Make one project fully reproducible with setup instructions, sample data, and example output.
