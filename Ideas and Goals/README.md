@@ -6,3 +6,4 @@
 - SC-500
 - AWS research
 - Google Cloud research
+- Finish reading Security Engineering book
