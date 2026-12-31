@@ -12,8 +12,6 @@
 
 ## Feasible Weekend Projects
 
-These are sized as small, focused versions; choose one at a time.
-
 - Build a local Wazuh lab that monitors Windows events and alerts on repeated failed logons.
 - Add one Linux machine to Wazuh and monitor SSH logins or configuration changes.
 - Create a few Sigma-style detection rules, noting their log sources and likely false positives.
